@@ -8,77 +8,110 @@
 
 ## 1. Objective
 
-Assess endpoint readiness before deploying
-Microsoft Defender for Endpoint.
-
-The assessment uses Microsoft's official MDE
-Client Analyzer to identify connectivity,
-configuration and component readiness issues.
+Assess endpoint security readiness before deploying
+Microsoft Defender for Endpoint and identify
+configuration or connectivity issues.
 
 ## 2. Lab Environment
 
 | Attribute | Observed Configuration |
 |---|---|
+| Device | Workstation-002 |
 | Operating System | Windows 11 Pro |
 | Architecture | 64-bit |
+| OS Build | 26200.9457 |
 | Active Directory Joined | No |
 | Microsoft Entra Joined | No |
 | Tamper Protection | Enabled |
 | Sense Service | Stopped |
-| Basic TCP 443 Connectivity | Successful |
-| EDR Cloud Service Connectivity Test | Successful |
+| WinHTTP Proxy | Direct Access |
 
-## 3. Diagnostic Findings
+## 3. Initial Diagnostic Assessment
 
-The initial assessment identified:
+Microsoft's MDE Client Analyzer identified:
 
 - 1 error
 - 2 warnings
 - 9 informational findings
 
-| Finding ID | Issue | Status |
-|---|---|---|
-| 132029 | SmartScreen connectivity test failed | Open |
-| 121012 | Outdated security intelligence | Open |
-| 131020 | Streamlined connectivity requirements not met | Open |
-
-## 4. Remediation Plan
-
-| Issue | Proposed Action |
+| Finding ID | Issue |
 |---|---|
-| Outdated security intelligence | Update Defender signatures |
-| Streamlined connectivity | Review supported component updates |
-| SmartScreen connectivity | Review settings and investigate connectivity |
+| 132029 | SmartScreen service connectivity failure |
+| 121012 | Outdated security intelligence |
+| 131020 | Streamlined connectivity requirements not met |
 
-## 5. Technical Assessment
+## 4. Remediation
 
-The endpoint successfully established basic
-TCP connectivity to the Defender portal.
+The outdated Defender security intelligence
+was addressed through a security intelligence update.
 
-The Client Analyzer also reported successful
-connectivity to the tested EDR cloud service URLs.
+Following remediation, the MDE Client Analyzer
+was executed again to evaluate the results.
 
-However, SmartScreen connectivity and streamlined
-connectivity readiness require further assessment.
+## 5. Before-and-After Validation
 
-The stopped Sense service is consistent with
-a potential pre-onboarding state, subject to
-confirmation of the device's onboarding status.
+| Security Check | Before | After |
+|---|---|---|
+| Security Intelligence | 1.467.5.0 | 1.467.6.0 |
+| Security Intelligence Warning | Present | Resolved |
+| EDR Cloud CnC Connectivity | Passed | Passed |
+| Tamper Protection | Enabled | Enabled |
+| SmartScreen Connectivity | Failed | Failed |
+| Streamlined Connectivity | Not Ready | Not Ready |
+| Total Errors | 1 | 1 |
+| Total Warnings | 2 | 1 |
 
-## 6. Supporting Evidence
+The latest diagnostic assessment also confirmed
+successful EDR Cyber cloud connectivity.
 
-Evidence will be maintained in the sanitised
-Scenario 1 screenshot directory.
+## 6. Deployment Decision
 
-[View Practical Evidence](../screenshots-sanitised/scenario-1/)
+Standard connectivity has been selected as the
+proposed onboarding method because the endpoint
+does not currently meet the streamlined
+connectivity requirements.
 
-## 7. Conclusion
+The remaining connectivity prerequisites will
+be confirmed before deployment.
 
-The readiness assessment identified technical
-issues before deployment, reducing the risk
-of an unsuccessful endpoint rollout.
+## 7. Outstanding Findings
 
-Remediation and revalidation are in progress.
+| Finding | Status | Next Action |
+|---|---|---|
+| SmartScreen Connectivity | Open | Investigate during network protection assessment |
+| Streamlined Connectivity | Open | Assess supported sensor updates |
 
-No successful endpoint onboarding is claimed
-at this stage.
+No existing security protections were required
+to be disabled as part of the proposed approach.
+
+## 8. Supporting Evidence
+
+- [Initial Diagnostic Assessment](../screenshots-sanitised/scenario-1/01-04e-mde-client-analyzer-results.png)
+- [Post-Remediation Assessment](../screenshots-sanitised/scenario-1/01-04i-mde-client-analyzer-revalidation.png)
+- [Basic Network Connectivity](../screenshots-sanitised/scenario-1/01-04d-network-connectivity.png)
+
+## 9. Business Outcome
+
+The pre-deployment assessment identified
+security and compatibility issues before
+endpoint onboarding.
+
+One identified warning was successfully resolved
+and verified through repeated diagnostic testing.
+
+Remaining findings have been documented to
+support controlled deployment decisions.
+
+## 10. Conclusion
+
+The assessment demonstrates practical endpoint
+troubleshooting, security remediation,
+diagnostic validation and risk-based
+technical decision-making.
+
+Endpoint onboarding remains pending.
+
+---
+
+All activities were conducted within an
+authorised lab environment.
