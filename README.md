@@ -127,12 +127,12 @@ architecture for the practical lab.
 
 | Phase | Activity | Status |
 |---|---|---|
-| 01 | Lab Preparation and Licensing | In Progress |
-| 02 | Endpoint Pilot Design | In Progress |
-| 03 | Advanced Features | In Progress |
-| 04 | Windows Endpoint Onboarding | In Progress |
-| 05 | Device Health and Telemetry | In Progress |
-| 06 | Safe Detection Testing | In Progress |
+| 01 | Lab Preparation and Licensing | Completed |
+| 02 | Endpoint Pilot Design | Completed |
+| 03 | Advanced Features | Completed |
+| 04 | Windows Endpoint Onboarding | Completed |
+| 05 | Device Health and Telemetry | Completed |
+| 06 | Safe Detection Testing | Completed |
 | 07 | Offboarding and Rollback | In Progress |
 | 08 | Endpoint Security Baseline | In Progress |
 | 09 | Antivirus Protection | Planned |
@@ -150,6 +150,35 @@ identity security and enterprise cybersecurity architecture.
 - [Microsoft Entra Identity Security](https://github.com/NajibREZAI/microsoft-entra-identity-security)
 - [Enterprise Security Architecture](https://github.com/NajibREZAI/enterprise-security-architecture)
 - [Previous Practical Security Evidence](https://github.com/NajibREZAI/microsoft-entra-identity-security/tree/main/screenshots-sanitised)
+
+## Practical Achievement — Threat Detection and Response
+
+Successfully validated Microsoft Defender for
+Endpoint behaviour detection through an
+authorised Microsoft security demonstration.
+
+| Security Metric | Observed Result |
+|---|---|
+| Pre-Test Active Alerts | 0 |
+| Generated Test Alerts | 1 |
+| Observed Detection Interval | Approximately 1 second |
+| Threat Detection | Successful |
+| Process Termination | Successful |
+| Automated Remediation | Successful |
+
+### Demonstrated Technical Skills
+
+- Endpoint threat detection and response
+- Microsoft Defender XDR investigation
+- SOC alert triage
+- Process tree analysis
+- Device timeline investigation
+- Advanced Hunting with KQL
+- Multi-table security evidence correlation
+- Alert classification and resolution
+
+[View Full SOC Investigation](04-validation/detection-test.md)
+
 
 ## Project Disclaimer
 
