@@ -180,6 +180,40 @@ authorised Microsoft security demonstration.
 [View Full SOC Investigation](04-validation/detection-test.md)
 
 
+## Scenario 1 — Practical Implementation and Evidence
+
+This scenario demonstrates the deployment, monitoring, investigation and recovery of a Windows 11 endpoint using Microsoft Defender for Endpoint in an authorised simulated enterprise environment.
+
+### Implementation Portfolio
+
+| Implementation Area | Demonstrated Skills | Technical Evidence |
+|---|---|---|
+| Endpoint readiness | Licensing, connectivity and troubleshooting | [View assessment](04-validation/pre-onboarding-diagnostics.md) |
+| Endpoint onboarding | Defender deployment and sensor verification | [View validation](04-validation/onboarding-validation.md) |
+| Endpoint monitoring | Device classification, authentication and process telemetry | [View investigation](04-validation/device-health-and-telemetry.md) |
+| Threat detection | SOC alert triage, process analysis and KQL | [View investigation](04-validation/detection-test.md) |
+| Endpoint recovery | Controlled offboarding, re-onboarding and recovery validation | [View recovery](05-remediation/rollback-plan.md) |
+
+### Practical Evidence Repository
+
+The implementation is supported by sanitised screenshots documenting configuration, security testing, investigation and validation activities.
+
+[Explore Scenario 1 Implementation Screenshots](screenshots-sanitised/scenario-1/)
+
+### Technologies Demonstrated
+
+- Microsoft Defender for Endpoint
+- Microsoft Defender XDR
+- Microsoft Entra ID
+- Windows 11
+- PowerShell
+- Kusto Query Language (KQL)
+- Endpoint Detection and Response (EDR)
+- Security Operations and Incident Investigation
+
+> Developed and implemented by Najib Rezai in an authorised simulated cybersecurity environment for professional portfolio demonstration.
+
+
 ## Project Disclaimer
 
 This project is developed by Najib Rezai for
