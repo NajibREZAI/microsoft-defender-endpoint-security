@@ -133,13 +133,13 @@ architecture for the practical lab.
 | 04 | Windows Endpoint Onboarding | Completed |
 | 05 | Device Health and Telemetry | Completed |
 | 06 | Safe Detection Testing | Completed |
-| 07 | Offboarding and Rollback | In Progress |
+| 07 | Offboarding and Rollback | Completed |
 | 08 | Endpoint Security Baseline | In Progress |
-| 09 | Antivirus Protection | Planned |
-| 10 | Cloud, Network and PUA Protection | Planned |
-| 11 | Attack Surface Reduction | Planned |
-| 12 | Tamper Protection and EDR | Planned |
-| 13 | Validation and Remediation | Planned |
+| 09 | Antivirus Protection | In Progress  |
+| 10 | Cloud, Network and PUA Protection | In Progress  |
+| 11 | Attack Surface Reduction | In Progress  |
+| 12 | Tamper Protection and EDR | In Progress  |
+| 13 | Validation and Remediation | In Progress  |
 | 14 | Portfolio Completion | Planned |
 
 ## Supporting Cybersecurity Projects
