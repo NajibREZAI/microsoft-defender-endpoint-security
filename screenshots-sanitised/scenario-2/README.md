@@ -1,23 +1,19 @@
 # Scenario 2 — Endpoint Protection Evidence
 
-**Author:** Najib Rezai
+## Phase 8 — Endpoint Security Baseline
 
-## Planned Evidence Categories
+| Evidence | Description |
+|---|---|
+| [Antivirus Assessment](08-01-antivirus-security-baseline.png) | Existing antivirus security configuration |
+| [Advanced Protection](08-02-advanced-protection-baseline.png) | Cloud, network and PUA protection |
+| [ASR Assessment](08-03-asr-rules-baseline.png) | Existing attack surface reduction configuration |
+| [Firewall Assessment](08-04-windows-firewall-baseline.png) | Windows Firewall profile configuration |
+| [Endpoint Exposure](08-05-endpoint-exposure-baseline.png) | Device vulnerability and exposure assessment |
+| [Security Recommendations](08-06-security-recommendations-baseline.png) | Identified security weaknesses |
 
-- Microsoft Defender Antivirus configuration.
-- Cloud-delivered protection.
-- Network protection.
-- Potentially unwanted application protection.
-- Attack Surface Reduction rules.
-- Tamper protection.
-- EDR protection assessment.
-- Security recommendations.
-- Protection validation.
+## Supporting Documentation
 
-## Status
+[Full Endpoint Security Baseline Assessment](../../04-validation/endpoint-security-baseline.md)
 
-Planned.
-
-Practical evidence will be added after
-endpoint protection controls are implemented
-and validated in the authorised lab.
+Additional evidence will be published as subsequent
+endpoint protection controls are implemented and validated.
