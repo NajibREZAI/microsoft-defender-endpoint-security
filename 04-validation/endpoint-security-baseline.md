@@ -121,6 +121,59 @@ approach rather than Microsoft's official severity ratings.
 
 ![Identified Security Weaknesses](../screenshots-sanitised/scenario-2/08-06-security-recommendations-baseline.png)
 
+
+### Consolidated Security Baseline Results
+
+The following results were collected through PowerShell
+and Microsoft Defender XDR during the pre-change
+endpoint security assessment.
+
+| Security Control | Observed Configuration |
+|---|---|
+| Microsoft Defender Antivirus | Active (Normal mode) |
+| Real-Time Protection | Enabled |
+| Behaviour Monitoring | Enabled |
+| Tamper Protection | Enabled |
+| Cloud-Delivered Protection | Enabled |
+| Automatic Sample Submission | Safe samples |
+| Block at First Sight | Enabled |
+| Network Protection | Disabled |
+| PUA Protection | Audit mode |
+| Attack Surface Reduction | No configured rule entries returned |
+| Windows Firewall | All three profiles disabled |
+| Full Antivirus Scan | No scan recorded |
+
+### Endpoint Security Metrics
+
+| Security Metric | Baseline Result |
+|---|---|
+| Active Security Recommendations | 66 |
+| Discovered Vulnerabilities | 246 |
+| Critical Vulnerabilities | 52 |
+| High Vulnerabilities | 137 |
+| Medium Vulnerabilities | 52 |
+| Low Vulnerabilities | 5 |
+| Exposure Level | Medium |
+| Internet-Facing Device | Yes |
+| Sensor Health | Active |
+| Onboarding Status | Onboarded |
+
+### Additional Security Findings
+
+| Finding | Proposed Priority | Recommended Action |
+|---|---|---|
+| Disabled Windows Firewall profiles | High | Review authorised access and restore firewall protection safely |
+| Network protection disabled | High | Assess and implement network protection |
+| ASR rule entries not returned | High | Assess and deploy appropriate ASR rules |
+| Full antivirus scan not recorded | Medium | Perform and validate a full scan |
+
+These findings establish measurable baseline values
+for comparison following endpoint hardening.
+
+No remediation is claimed at this stage.
+
+[View All Supporting Evidence](../screenshots-sanitised/scenario-2/)
+
 ## 8. Assessment Outcome
 
 The assessment establishes a pre-change security baseline
