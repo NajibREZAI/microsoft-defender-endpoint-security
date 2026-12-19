@@ -211,8 +211,48 @@ The implementation is supported by sanitised screenshots documenting configurati
 - Endpoint Detection and Response (EDR)
 - Security Operations and Incident Investigation
 
-> Developed and implemented by Najib Rezai in an authorised simulated cybersecurity environment for professional portfolio demonstration.
+ 
+## Scenario 2 — Endpoint Protection and Hardening
 
+Building upon the endpoint onboarding and threat detection
+capabilities established in Scenario 1, this scenario focuses
+on reducing security weaknesses and implementing preventive
+endpoint security controls.
+
+### Implementation Portfolio
+
+| Implementation Area | Objective | Status |
+|---|---|---|
+| Security baseline | Assess existing security controls | Completed |
+| Antivirus protection | Strengthen malware prevention | Planned |
+| Cloud and network protection | Prevent emerging and web-based threats | Planned |
+| Attack Surface Reduction | Reduce dangerous application behaviours | Planned |
+| Tamper protection and EDR | Protect security controls and maintain visibility | Planned |
+| Security remediation | Reduce identified security weaknesses | Planned |
+
+### Architecture and Practical Evidence
+
+- [Business Requirements](01-requirements/business-requirements.md)
+- [Endpoint Protection Architecture](02-design/endpoint-protection-design.md)
+- [Security Baseline Assessment](04-validation/endpoint-security-baseline.md)
+- [Explore Practical Implementation Screenshots](screenshots-sanitised/scenario-2/)
+
+### Initial Security Assessment
+
+Microsoft Defender identified 66 active security
+recommendations during the baseline assessment.
+
+Priority findings included unnecessary internet exposure,
+browser security weaknesses and PUA protection configuration.
+
+These findings will inform the subsequent endpoint
+hardening and remediation activities.
+
+![Endpoint Security Assessment](screenshots-sanitised/scenario-2/08-06-security-recommendations-baseline.png)
+
+
+
+> Developed and implemented by Najib Rezai in an authorised simulated cybersecurity environment for professional portfolio demonstration
 
 ## Project Disclaimer
 
