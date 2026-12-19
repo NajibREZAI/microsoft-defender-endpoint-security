@@ -134,7 +134,7 @@ architecture for the practical lab.
 | 05 | Device Health and Telemetry | Completed |
 | 06 | Safe Detection Testing | Completed |
 | 07 | Offboarding and Rollback | Completed |
-| 08 | Endpoint Security Baseline | In Progress |
+| 08 | Endpoint Security Baseline | Completed |
 | 09 | Antivirus Protection | In Progress  |
 | 10 | Cloud, Network and PUA Protection | In Progress  |
 | 11 | Attack Surface Reduction | In Progress  |
