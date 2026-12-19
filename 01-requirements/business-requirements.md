@@ -55,5 +55,47 @@ threat prevention, detection and incident response.
 - Improved threat detection and response.
 - Evidence-based security validation.
 
-These outcomes remain subject to implementation
-and practical verification.
+---
+
+# Scenario 2 — Enterprise Endpoint Protection
+
+## Business Background
+
+Following the successful onboarding of a Windows endpoint,
+Contoso Professional Services requires additional preventive
+security controls to protect its devices against modern
+cybersecurity threats.
+
+Although the endpoint is monitored through Microsoft Defender
+for Endpoint, monitoring alone does not eliminate security
+weaknesses or prevent every attack.
+
+## Business Requirements
+
+| ID | Requirement |
+|---|---|
+| BR-11 | Establish an endpoint security baseline |
+| BR-12 | Strengthen antivirus and malware protection |
+| BR-13 | Implement cloud-delivered threat protection |
+| BR-14 | Protect against malicious network destinations |
+| BR-15 | Block potentially unwanted applications |
+| BR-16 | Reduce exposure to ransomware and malicious scripts |
+| BR-17 | Protect security settings against unauthorised modification |
+| BR-18 | Assess and remediate prioritised security weaknesses |
+| BR-19 | Validate security controls through authorised testing |
+| BR-20 | Document measurable security improvements |
+
+## Expected Business Outcomes
+
+- Improved protection against malware and ransomware.
+- Reduced endpoint attack surface.
+- Improved security resilience.
+- Reduced exposure to preventable threats.
+- Improved visibility of endpoint security weaknesses.
+- Evidence-based security validation.
+
+## Implementation Evidence
+
+[View Endpoint Security Baseline Assessment](../04-validation/endpoint-security-baseline.md)
+
+[View Scenario 2 Practical Evidence](../screenshots-sanitised/scenario-2/)
