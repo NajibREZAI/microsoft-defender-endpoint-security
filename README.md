@@ -237,6 +237,7 @@ endpoint security controls.
 - [Security Baseline Assessment](04-validation/endpoint-security-baseline.md)
 - [Explore Practical Implementation Screenshots](screenshots-sanitised/scenario-2/)
 - [Azure Network Security and Firewall Remediation](05-remediation/azure-network-firewall-remediation.md)
+- [Microsoft Defender Antivirus Protection](03-implementation/antivirus-protection.md)
 
 ### Initial Security Assessment
 
