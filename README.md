@@ -254,8 +254,22 @@ hardening and remediation activities.
 ![Endpoint Security Assessment](screenshots-sanitised/scenario-2/08-06-security-recommendations-baseline.png)
 
 
+### Practical Implementation — Advanced Threat Prevention
 
-> Developed and implemented by Najib Rezai in an authorised simulated cybersecurity environment for professional portfolio demonstration
+Strengthened the security posture of a Windows 11 endpoint hosted in Microsoft Azure by implementing additional Microsoft Defender protection capabilities.
+
+| Security Control | Before | After |
+|---|---|---|
+| Network Protection | Disabled | Block Mode |
+| PUA Protection | Audit Mode | Block Mode |
+| Cloud Protection | Enabled | Retained |
+| Block at First Sight | Enabled | Retained |
+
+The implementation incorporates PowerShell security administration, controlled security testing, Windows security event analysis and KQL-based threat hunting.
+
+![Advanced Endpoint Protection](screenshots-sanitised/scenario-2/10-03-network-protection-block-mode.png)
+
+**[Explore Full Technical Implementation and Practical Evidence](03-implementation/cloud-network-pua-protection.md)**
 
 ## Project Disclaimer
 
@@ -269,8 +283,6 @@ restricted to authorised lab environments.
 Only sanitised evidence and verified outcomes
 will be published. No production deployment
 or unverified security outcome is claimed.
-
-
 
 Cybersecurity Engineer| Security Operations | Endpoint Security |
 Identity Security | Cloud Security
