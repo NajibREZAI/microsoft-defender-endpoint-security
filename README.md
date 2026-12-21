@@ -137,10 +137,10 @@ architecture for the practical lab.
 | 08 | Endpoint Security Baseline | Completed |
 | 09 | Antivirus Protection | Completed  |
 | 10 | Cloud, Network and PUA Protection | Completed  |
-| 11 | Attack Surface Reduction | In Progress  |
-| 12 | Tamper Protection and EDR | In Progress  |
+| 11 | Attack Surface Reduction | Completed  |
+| 12 | Tamper Protection and EDR | Completed |
 | 13 | Validation and Remediation | In Progress  |
-| 14 | Portfolio Completion | Planned |
+| 14 | Portfolio Completion | In progress |
 
 ## Supporting Cybersecurity Projects
 
@@ -240,6 +240,7 @@ endpoint security controls.
 - [Microsoft Defender Antivirus Protection](03-implementation/antivirus-protection.md)
 - [Advanced Endpoint Threat Prevention — Cloud, Network and PUA Protection](03-implementation/cloud-network-pua-protection.md)
 - [Attack Surface Reduction — Implementation and Security Validation](03-implementation/attack-surface-reduction.md)
+- [Tamper Protection and EDR Security Assessment](03-implementation/tamper-protection-and-edr.md)
 
 ### Initial Security Assessment
 
