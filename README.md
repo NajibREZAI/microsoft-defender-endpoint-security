@@ -239,6 +239,7 @@ endpoint security controls.
 - [Azure Network Security and Firewall Remediation](05-remediation/azure-network-firewall-remediation.md)
 - [Microsoft Defender Antivirus Protection](03-implementation/antivirus-protection.md)
 - [Advanced Endpoint Threat Prevention — Cloud, Network and PUA Protection](03-implementation/cloud-network-pua-protection.md)
+- [Attack Surface Reduction — Implementation and Security Validation](03-implementation/attack-surface-reduction.md)
 
 ### Initial Security Assessment
 
