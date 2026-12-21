@@ -135,8 +135,8 @@ architecture for the practical lab.
 | 06 | Safe Detection Testing | Completed |
 | 07 | Offboarding and Rollback | Completed |
 | 08 | Endpoint Security Baseline | Completed |
-| 09 | Antivirus Protection | In Progress  |
-| 10 | Cloud, Network and PUA Protection | In Progress  |
+| 09 | Antivirus Protection | Completed  |
+| 10 | Cloud, Network and PUA Protection | Completed  |
 | 11 | Attack Surface Reduction | In Progress  |
 | 12 | Tamper Protection and EDR | In Progress  |
 | 13 | Validation and Remediation | In Progress  |
@@ -238,6 +238,7 @@ endpoint security controls.
 - [Explore Practical Implementation Screenshots](screenshots-sanitised/scenario-2/)
 - [Azure Network Security and Firewall Remediation](05-remediation/azure-network-firewall-remediation.md)
 - [Microsoft Defender Antivirus Protection](03-implementation/antivirus-protection.md)
+- [Advanced Endpoint Threat Prevention — Cloud, Network and PUA Protection](03-implementation/cloud-network-pua-protection.md)
 
 ### Initial Security Assessment
 
