@@ -8,7 +8,7 @@
 ![Windows](https://img.shields.io/badge/Platform-Windows_11-0078D4?style=for-the-badge)
 ![EDR](https://img.shields.io/badge/Security-EDR-663399?style=for-the-badge)
 ![ASR](https://img.shields.io/badge/Security-ASR-2E8B57?style=for-the-badge)
-![Project](https://img.shields.io/badge/Project-In_Progress-orange?style=for-the-badge)
+![Project](https://img.shields.io/badge/Project-Completed-success?style=for-the-badge)
 
 ---
 
@@ -282,7 +282,6 @@ endpoint security controls.
 - [Attack Surface Reduction — Implementation and Security Validation](03-implementation/attack-surface-reduction.md)
 - [Tamper Protection and EDR Security Assessment](03-implementation/tamper-protection-and-edr.md)
 - [Final Endpoint Security Validation and Remediation — Before and After Results](04-validation/final-endpoint-security-validation.md)
-- [Project](https://img.shields.io/badge/Project-Completed-success?style=for-the-badge)
 
 ### Initial Security Assessment
 
@@ -314,6 +313,25 @@ The implementation incorporates PowerShell security administration, controlled s
 ![Advanced Endpoint Protection](screenshots-sanitised/scenario-2/10-03-network-protection-block-mode.png)
 
 **[Explore Full Technical Implementation and Practical Evidence](03-implementation/cloud-network-pua-protection.md)**
+
+## Project Conclusion
+
+This project strengthened my practical understanding
+of enterprise endpoint security, from initial device
+onboarding through threat detection, security hardening,
+remediation and final validation.
+
+The final assessment reported a reduction in
+vulnerabilities from 246 to 24 within the simulated
+environment. Remaining security risks were documented
+for ongoing remediation.
+
+Please review the following evidence:
+
+- [Final Security Assessment](04-validation/final-endpoint-security-validation.md)
+- [Scenario 1 Practical Evidence](screenshots-sanitised/scenario-1/)
+- [Scenario 2 Practical Evidence](screenshots-sanitised/scenario-2/)
+- [Lessons Learned](06-lessons-learned/lessons-learned.md)
 
 ## Project Disclaimer
 
