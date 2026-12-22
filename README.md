@@ -139,8 +139,8 @@ architecture for the practical lab.
 | 10 | Cloud, Network and PUA Protection | Completed  |
 | 11 | Attack Surface Reduction | Completed  |
 | 12 | Tamper Protection and EDR | Completed |
-| 13 | Validation and Remediation | In Progress  |
-| 14 | Portfolio Completion | In progress |
+| 13 | Validation and Remediation | Completed  |
+| 14 | Portfolio Completion | Next phase |
 
 ## Supporting Cybersecurity Projects
 
@@ -241,6 +241,7 @@ endpoint security controls.
 - [Advanced Endpoint Threat Prevention — Cloud, Network and PUA Protection](03-implementation/cloud-network-pua-protection.md)
 - [Attack Surface Reduction — Implementation and Security Validation](03-implementation/attack-surface-reduction.md)
 - [Tamper Protection and EDR Security Assessment](03-implementation/tamper-protection-and-edr.md)
+- [Final Endpoint Security Validation and Remediation — Before and After Results](04-validation/final-endpoint-security-validation.md)
 
 ### Initial Security Assessment
 
