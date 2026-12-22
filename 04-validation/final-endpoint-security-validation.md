@@ -1,0 +1,111 @@
+# Phase 13 — Final Endpoint Security Validation and Remediation
+
+## Executive Summary
+
+This phase evaluates the security posture of Workstation-002 following the implementation of layered endpoint security controls.
+
+The objective is to assess improvements, verify security configurations and identify residual risks requiring further attention.
+
+## 1. Remaining Security Recommendations
+
+Microsoft Defender Vulnerability Management was reviewed to identify and prioritise outstanding endpoint security weaknesses.
+
+![Remaining Security Recommendations](../screenshots-sanitised/scenario-2/13-01-remaining-security-recommendations.png)
+
+## 2. Vulnerability Remediation
+
+### Microsoft Edge
+
+The browser version and available security updates were assessed to address previously identified software vulnerabilities.
+
+![Microsoft Edge Security Update](../screenshots-sanitised/scenario-2/13-02-microsoft-edge-remediation.png)
+
+### Windows Security Updates
+
+Windows Update was reviewed to identify available operating system security updates.
+
+![Windows Security Updates](../screenshots-sanitised/scenario-2/13-03-windows-security-update-status.png)
+
+## 3. Final Security Configuration Validation
+
+### Antivirus and Firewall
+
+![Final Antivirus and Firewall Validation](../screenshots-sanitised/scenario-2/13-04-final-antivirus-and-firewall-validation.png)
+
+### Advanced Endpoint Protection
+
+![Final Advanced Protection Validation](../screenshots-sanitised/scenario-2/13-05-final-advanced-protection-validation.png)
+
+## 4. Security Control Comparison
+
+| Security Control | Original Baseline | Target Configuration |
+|---|---|---|
+| Windows Firewall | Disabled | Enabled |
+| Network Protection | Disabled | Block mode |
+| PUA Protection | Audit mode | Block mode |
+| ASR Rules | No configured entries returned | Three selected rules in block mode |
+| Cloud Protection | Enabled | Retained |
+| Tamper Protection | Enabled | Retained |
+| Defender Antivirus | Active | Retained |
+
+## 5. Final Endpoint Security Posture
+
+![Final Endpoint Security Posture](../screenshots-sanitised/scenario-2/13-06-final-endpoint-security-posture.png)
+
+![Final Security Recommendations](../screenshots-sanitised/scenario-2/13-07-final-security-recommendations.png)
+
+![Final Vulnerability Assessment](../screenshots-sanitised/scenario-2/13-08-final-vulnerability-assessment.png)
+
+## 6. Measurable Security Outcomes
+
+| Security Metric | Phase 8 Baseline | Final Result |
+|---|---:|---:|
+| Active recommendations | 66 | Pending |
+| Total vulnerabilities | 246 | Pending |
+| Critical vulnerabilities | 52 | Pending |
+| High vulnerabilities | 137 | Pending |
+| Medium vulnerabilities | 52 | Pending |
+| Low vulnerabilities | 5 | Pending |
+
+Final results are based on the same endpoint and equivalent assessment filters.
+
+## 7. Security Operations Investigation
+
+KQL Advanced Hunting was used to identify software vulnerabilities and support risk-based remediation priorities.
+
+![KQL Vulnerability Investigation](../screenshots-sanitised/scenario-2/13-09-kql-vulnerability-investigation.png)
+
+## 8. Residual Risk and Remediation Register
+
+| Finding | Recommended Action | Status |
+|---|---|---|
+| Unnecessary inbound exposure | Validate restricted Azure NSG configuration | Verify |
+| Microsoft Edge vulnerabilities | Verify updated software version and refreshed vulnerability data | Verify |
+| Remaining critical and high vulnerabilities | Prioritise applicable security updates | Review |
+| Outstanding security recommendations | Assign ownership and track remediation | Ongoing |
+
+## 9. Business Value
+
+The project demonstrates a structured approach to endpoint security hardening, vulnerability management and evidence-based security assurance.
+
+Remaining risks are documented rather than assumed to be eliminated.
+
+## 10. Technical Skills Demonstrated
+
+- Microsoft Defender for Endpoint
+- Defender Vulnerability Management
+- Security posture assessment
+- Risk-based vulnerability remediation
+- PowerShell security validation
+- KQL Advanced Hunting
+- Technical reporting
+
+## Previous Implementation Evidence
+
+- [Original Security Baseline](endpoint-security-baseline.md)
+- [Azure Firewall Remediation](../05-remediation/azure-network-firewall-remediation.md)
+- [Antivirus Protection](../03-implementation/antivirus-protection.md)
+- [Advanced Threat Prevention](../03-implementation/cloud-network-pua-protection.md)
+- [Attack Surface Reduction](../03-implementation/attack-surface-reduction.md)
+- [Tamper Protection and EDR](../03-implementation/tamper-protection-and-edr.md)
+- [All Scenario 2 Screenshots](../screenshots-sanitised/scenario-2/)
