@@ -140,7 +140,7 @@ architecture for the practical lab.
 | 11 | Attack Surface Reduction | Completed  |
 | 12 | Tamper Protection and EDR | Completed |
 | 13 | Validation and Remediation | Completed  |
-| 14 | Portfolio Completion | Next phase |
+| 14 | Portfolio Completion | Completed |
 
 ## Supporting Cybersecurity Projects
 
@@ -224,11 +224,11 @@ endpoint security controls.
 | Implementation Area | Objective | Status |
 |---|---|---|
 | Security baseline | Assess existing security controls | Completed |
-| Antivirus protection | Strengthen malware prevention | Planned |
-| Cloud and network protection | Prevent emerging and web-based threats | Planned |
-| Attack Surface Reduction | Reduce dangerous application behaviours | Planned |
-| Tamper protection and EDR | Protect security controls and maintain visibility | Planned |
-| Security remediation | Reduce identified security weaknesses | Planned |
+| Antivirus protection | Strengthen malware prevention | Completed |
+| Cloud and network protection | Prevent emerging and web-based threats | Completed |
+| Attack Surface Reduction | Reduce dangerous application behaviours | Completed |
+| Tamper protection and EDR | Protect security controls and maintain visibility | Completed |
+| Security remediation | Reduce identified security weaknesses | Completed |
 
 ### Architecture and Practical Evidence
 
@@ -242,6 +242,7 @@ endpoint security controls.
 - [Attack Surface Reduction — Implementation and Security Validation](03-implementation/attack-surface-reduction.md)
 - [Tamper Protection and EDR Security Assessment](03-implementation/tamper-protection-and-edr.md)
 - [Final Endpoint Security Validation and Remediation — Before and After Results](04-validation/final-endpoint-security-validation.md)
+- [Project](https://img.shields.io/badge/Project-Completed-success?style=for-the-badge)
 
 ### Initial Security Assessment
 
@@ -279,13 +280,6 @@ The implementation incorporates PowerShell security administration, controlled s
 This project is developed by Najib Rezai for
 professional development, educational purposes
 and practical cybersecurity portfolio demonstration.
-
-All implementation and testing activities are
-restricted to authorised lab environments.
-
-Only sanitised evidence and verified outcomes
-will be published. No production deployment
-or unverified security outcome is claimed.
 
 Cybersecurity Engineer| Security Operations | Endpoint Security |
 Identity Security | Cloud Security
