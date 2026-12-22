@@ -93,12 +93,22 @@ KQL Advanced Hunting was used to identify software vulnerabilities and support r
 
 ## 8. Residual Risk and Remediation Register
 
-| Finding | Recommended Action | Status |
+Although the endpoint security posture improved,
+several risks require ongoing attention.
+
+| Remaining Risk | Recommended Action | Status |
 |---|---|---|
-| Unnecessary inbound exposure | Validate restricted Azure NSG configuration | Verify |
-| Microsoft Edge vulnerabilities | Verify updated software version and refreshed vulnerability data | Verify |
-| Remaining critical and high vulnerabilities | Prioritise applicable security updates | Review |
-| Outstanding security recommendations | Assign ownership and track remediation | Ongoing |
+| OpenSSL vulnerabilities | Update affected applications and reassess | Outstanding |
+| Internet-facing endpoint | Review remaining external exposure | Ongoing |
+| 60 active security recommendations | Prioritise and assign remediation actions | Ongoing |
+| Medium exposure level | Continue endpoint hardening and monitoring | Ongoing |
+
+No critical vulnerabilities were reported in
+the final assessment. However, continuous
+monitoring and vulnerability management remain
+necessary at this stage. 
+
+![Remaining Security Recommendations](../screenshots-sanitised/scenario-2/13-07-final-security-recommendations.png)
 
 ## 9. Business Value
 
