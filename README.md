@@ -27,6 +27,46 @@ The objective is to demonstrate how an organisation
 can protect its devices while maintaining operational
 visibility and business continuity.
 
+## Project Achievements
+
+This project demonstrates the end-to-end
+implementation, investigation and validation
+of enterprise endpoint security.
+
+| Measurable Outcome | Result |
+|---|---|
+| Project phases completed | 14 |
+| Practical evidence screenshots | 114 |
+| Reported vulnerabilities | 246 reduced to 24 |
+| Reported vulnerability reduction | 90.2% |
+| Reported critical vulnerabilities | 52 reduced to 0 |
+| Controlled threat detection test | Successful |
+| Endpoint recovery and telemetry validation | Completed |
+
+### Practical Security Evidence
+
+![Microsoft Defender Threat Detection](screenshots-sanitised/scenario-1/06-03b-defender-alert-generated.png)
+
+*Controlled endpoint threat detection and
+Microsoft Defender XDR investigation.*
+
+![Final Security Assessment](screenshots-sanitised/scenario-2/13-08-final-vulnerability-assessment.png)
+
+*Final vulnerability assessment following
+endpoint hardening.*
+
+### Explore the Project
+
+I invite cybersecurity professionals and
+prospective employers to explore the documented
+implementation, security investigations and
+supporting practical evidence.
+
+- [Scenario 1 — Practical Evidence](screenshots-sanitised/scenario-1/)
+- [Scenario 2 — Practical Evidence](screenshots-sanitised/scenario-2/)
+- [Final Security Assessment](04-validation/final-endpoint-security-validation.md)
+- [Lessons Learned](06-lessons-learned/lessons-learned.md)
+
 ## Business Scenario
 
 Contoso Professional Services requires a secure
@@ -42,7 +82,7 @@ common cybersecurity threats.
 | Organisation | Contoso Professional Services |
 | Employee | Daniel Silva |
 | Department | Security Operations |
-| Device | WIN11-SOC-01 |
+| Device | Workstation-002 |
 | Operating System | Windows 11 |
 | Pilot | MDE-Windows-Pilot |
 | Device Tag | MDE-PILOT-SOC |
