@@ -2,40 +2,93 @@
 
 **Author:** Najib Rezai
 
-## Understanding Deployment Readiness
+## 1. Preparation Is an Important Part of Cybersecurity
 
-One of the important things I have learned
-so far is that implementing a security solution
-requires preparation.
+Before starting this project, I understood the
+importance of endpoint protection. However, working
+through the implementation taught me how important
+it is to check licensing, device readiness and
+network connectivity before deploying a security
+solution.
 
-Before onboarding a device, I needed to
-understand its operating system, licensing,
-security configuration and network connectivity.
+[View Preparation and Troubleshooting Evidence](../04-validation/pre-onboarding-diagnostics.md)
 
-## Troubleshooting
+## 2. A Monitored Device Is Not Necessarily a Secure Device
 
-Using Microsoft Defender Client Analyzer
-helped me identify issues that were not
-visible through a basic network connectivity test.
+One of the most interesting findings was discovering
+that a device connected to Microsoft Defender could
+still contain significant security weaknesses.
 
-I successfully resolved an outdated security
-intelligence warning and verified the improvement
-by repeating the diagnostic assessment.
+This taught me the difference between monitoring
+a device and actively protecting it.
 
-## Technical Decision-Making
+[View Initial Security Assessment](../04-validation/endpoint-security-baseline.md)
 
-I learned that not every configuration is
-appropriate for every environment.
+## 3. Security Must Support Business Operations
 
-The streamlined connectivity warning demonstrated
-the importance of reviewing technical prerequisites
-before selecting a deployment method.
+When securing the Azure virtual machine, I needed
+to reduce unnecessary network exposure without
+losing authorised remote access.
 
-## Documentation and Evidence
+This helped me understand why recovery planning,
+change management and business continuity are
+important parts of cybersecurity.
 
-This project has reinforced the importance
-of recording actual results rather than assuming
-that a configuration has worked.
+[View Azure Network and Firewall Remediation](../05-remediation/azure-network-firewall-remediation.md)
 
-I will continue updating this document as
-I complete the remaining practical activities.
+## 4. Testing Is Just as Important as Implementation
+
+I learned that configuring a security control
+does not automatically mean it works as intended.
+
+By performing controlled security tests and
+investigating the results through Microsoft Defender
+XDR and KQL, I gained a better understanding of how
+security analysts validate protection and investigate
+suspicious activity.
+
+[View Threat Detection and Investigation](../04-validation/detection-test.md)
+
+## 5. Cybersecurity Is a Continuous Process
+
+Throughout this project, the number of reported
+vulnerabilities decreased from 246 to 24,
+representing an observed reduction of 90.2%.
+
+However, some security recommendations remained
+outstanding. This reinforced my understanding
+that cybersecurity is not a one-time activity
+but an ongoing responsibility.
+
+[View Final Security Assessment and Results](../04-validation/final-endpoint-security-validation.md)
+
+## Personal Reflection
+
+Completing this project allowed me to develop
+both technical and non-technical cybersecurity
+skills.
+
+Beyond working with Microsoft Defender, Azure,
+PowerShell and KQL, I gained practical experience
+in problem-solving, risk assessment, critical
+thinking, security decision-making and technical
+documentation.
+
+Most importantly, this project helped me connect
+the cybersecurity concepts I have studied with
+practical enterprise security challenges.
+
+## Practical Evidence
+
+I have documented my work throughout this project
+using 114 supporting screenshots.
+
+I encourage prospective employers and cybersecurity
+professionals to take the time to explore the links
+below and review the practical evidence for themselves.
+
+- [Scenario 1 — Endpoint Onboarding, Monitoring and Threat Detection](../screenshots-sanitised/scenario-1/)
+- [Scenario 2 — Endpoint Protection, Hardening and Remediation](../screenshots-sanitised/scenario-2/)
+- [Final Security Validation and Measurable Results](../04-validation/final-endpoint-security-validation.md)
+
+Thank you for taking the time to review my work :)
