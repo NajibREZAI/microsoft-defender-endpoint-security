@@ -58,16 +58,32 @@ Windows Update was reviewed to identify available operating system security upda
 
 ## 6. Measurable Security Outcomes
 
-| Security Metric | Phase 8 Baseline | Final Result |
-|---|---:|---:|
-| Active recommendations | 66 | Pending |
-| Total vulnerabilities | 246 | Pending |
-| Critical vulnerabilities | 52 | Pending |
-| High vulnerabilities | 137 | Pending |
-| Medium vulnerabilities | 52 | Pending |
-| Low vulnerabilities | 5 | Pending |
+The original endpoint security assessment was
+compared with the final assessment following
+the implementation of layered security controls.
 
-Final results are based on the same endpoint and equivalent assessment filters.
+| Security Metric | Baseline | Final | Reduction |
+|---|---:|---:|---:|
+| Active security recommendations | 66 | 60 | 9.1% |
+| Total reported vulnerabilities | 246 | 24 | 90.2% |
+| Critical vulnerabilities | 52 | 0 | 100% |
+| High vulnerabilities | 137 | 14 | 89.8% |
+| Medium vulnerabilities | 52 | 6 | 88.5% |
+| Low vulnerabilities | 5 | 4 | 20% |
+
+The final assessment reported 222 fewer
+vulnerabilities than the original baseline.
+
+### Final Vulnerability Assessment
+
+![Final Vulnerability Assessment](../screenshots-sanitised/scenario-2/13-08-final-vulnerability-assessment.png)
+
+### KQL-Based Vulnerability Validation
+
+![KQL Investigation](../screenshots-sanitised/scenario-2/13-09-kql-vulnerability-investigation.png)
+
+These figures represent observed assessment
+results within the simulated environment.
 
 ## 7. Security Operations Investigation
 
